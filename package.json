@@ -1,0 +1,27 @@
+{
+  "name": "hi-sokcho",
+  "version": "0.2.0",
+  "private": true,
+  "description": "HI 속초 — 숙소에서 시작하는 상황 맞춤 여행 동선과 제휴 상점 성과 기반 혜택 (모바일 웹 시제품)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/serve.js",
+    "test": "node --test",
+    "evaluate": "node scripts/evaluate-engine.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}
