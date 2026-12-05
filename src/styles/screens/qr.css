@@ -1,0 +1,61 @@
+/* 숙소 QR 진입 */
+.qr {
+  background: linear-gradient(180deg, #dbeafe 0%, #fff 58%);
+}
+.qr .hero {
+  margin: 6px 20px 0;
+  border-radius: 20px;
+  overflow: hidden;
+  aspect-ratio: 16/11;
+}
+.qr .hero svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.ccard .ph img {
+  position: absolute;
+  inset: 0;
+}
+.qr h2 {
+  font-size: 26px;
+  line-height: 1.25;
+  margin: 20px 20px 8px;
+}
+.qr p {
+  margin: 0 20px;
+  color: #4b5563;
+}
+.msg {
+  margin: 16px 20px 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  font-size: 13.5px;
+  color: #374151;
+}
+.msg b {
+  color: var(--ink);
+}
+.msg .lnk {
+  color: var(--blue);
+  text-decoration: underline;
+}
+.bul {
+  margin: 14px 20px 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+.bul li {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  color: #374151;
+}
+.bul .ic {
+  color: var(--blue);
+}

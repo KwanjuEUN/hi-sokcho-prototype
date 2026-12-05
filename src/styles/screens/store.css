@@ -1,0 +1,259 @@
+/* 제휴 상점 쿠폰 승인 (S-05)과 승인 내역 (S-06) */
+.shead {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+}
+.shead .thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex: none;
+}
+.shead .thumb svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.shead .grow {
+  flex: 1;
+}
+.shead small {
+  display: block;
+  font-size: 12px;
+  color: var(--sub);
+}
+.shead select {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  min-height: 40px;
+  padding: 0 8px;
+  font-size: 14px;
+  background: #fff;
+  max-width: 150px;
+}
+.stabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 4px 20px 0;
+  padding: 4px;
+  background: var(--bg);
+  border-radius: 12px;
+}
+.stabs button {
+  border: 0;
+  background: transparent;
+  min-height: 40px;
+  border-radius: 9px;
+  font-size: 14px;
+  color: var(--sub);
+}
+.stabs button[aria-pressed='true'] {
+  background: #fff;
+  color: var(--ink);
+  font-weight: 700;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+.fh {
+  font-size: 18px;
+  margin: 18px 20px 2px;
+}
+.fh + p {
+  margin: 0 20px 12px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.fld {
+  margin: 0 20px 10px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 8px 14px;
+}
+.fld:focus-within {
+  border-color: var(--blue);
+}
+.fld label {
+  display: block;
+  font-size: 12px;
+  color: var(--sub);
+}
+.fld .ln {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.fld input {
+  flex: 1;
+  border: 0;
+  outline: 0;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 4px 0;
+  background: transparent;
+  letter-spacing: 0.5px;
+  width: 100%;
+}
+.fld .ok {
+  color: var(--green);
+}
+.vmsg {
+  margin: -4px 20px 10px;
+  font-size: 13px;
+}
+.vmsg.good {
+  color: var(--green);
+}
+.vmsg.bad {
+  color: var(--red);
+}
+.cond {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 0 20px 6px;
+  min-height: 44px;
+  font-size: 14px;
+}
+.cond input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--blue);
+}
+.calc {
+  margin: 12px 20px 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.calc h6 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+.calc .r {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  padding: 4px 0;
+  color: #374151;
+}
+.calc .r b {
+  white-space: nowrap;
+}
+.calc .r.big {
+  font-size: 16px;
+  color: var(--ink);
+  font-weight: 700;
+  border-top: 1px solid var(--line);
+  margin-top: 6px;
+  padding-top: 10px;
+}
+.calc .r.big b {
+  font-size: 22px;
+}
+.calc .r.fee {
+  font-size: 12.5px;
+  color: var(--sub);
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin-top: 8px;
+}
+.tot {
+  margin: 16px 20px 8px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--bsoft);
+}
+.tot small {
+  display: block;
+  font-size: 12.5px;
+  color: #475569;
+}
+.tot .amt {
+  font-size: 30px;
+  font-weight: 800;
+  margin: 2px 0;
+}
+.tot .amt span {
+  font-size: 16px;
+}
+.tot .r {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13.5px;
+  border-top: 1px solid #cddcfb;
+  margin-top: 10px;
+  padding-top: 10px;
+}
+.hist {
+  list-style: none;
+  margin: 6px 20px 16px;
+  padding: 0;
+}
+.hist li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.hist .ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--bg);
+  display: grid;
+  place-items: center;
+  flex: none;
+  color: var(--sub);
+}
+.hist .grow {
+  flex: 1;
+}
+.hist b {
+  font-size: 15.5px;
+  white-space: nowrap;
+}
+.hist small {
+  display: block;
+  font-size: 12px;
+  color: var(--sub);
+}
+.hist li.cx b {
+  text-decoration: line-through;
+  color: var(--mute);
+}
+.hist .cxb {
+  border: 1px solid var(--line);
+  background: #fff;
+  border-radius: 10px;
+  min-height: 36px;
+  padding: 0 10px;
+  font-size: 12.5px;
+}
+.settle {
+  margin: 0 20px 18px;
+  font-size: 12.5px;
+  color: var(--sub);
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--bg);
+}
+.ok-big {
+  text-align: center;
+  padding: 12px 0 6px;
+}
+.ok-big .c {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 10px;
+}
+.ok-big b {
+  font-size: 20px;
+}

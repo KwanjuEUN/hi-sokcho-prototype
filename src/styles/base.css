@@ -1,0 +1,54 @@
+/* 디자인 토큰(라이트·다크), 기본 글꼴, 초기화 */
+:root {
+  color-scheme: light dark;
+  --stage: light-dark(#e8edf4, #0d131d);
+  --panel: light-dark(#fff, #151d2a);
+  --pink: light-dark(#111827, #e8edf5);
+  --psub: light-dark(#5b6472, #9aa6b8);
+  --pline: light-dark(#dde3ec, #273244);
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+  min-width: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  margin: 0;
+  background: var(--stage);
+  color: var(--pink);
+  font:
+    15px/1.5 Pretendard,
+    'Pretendard Variable',
+    -apple-system,
+    'Apple SD Gothic Neo',
+    'Noto Sans KR',
+    sans-serif;
+  overflow-x: clip;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid #2b6bff;
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

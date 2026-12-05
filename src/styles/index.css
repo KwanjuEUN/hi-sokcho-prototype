@@ -1,0 +1,13 @@
+/* 빌드 시 이 순서대로 하나의 스타일시트로 합쳐집니다. */
+@import './base.css';
+@import './stage.css';
+@import './app.css';
+@import './screens/qr.css';
+@import './screens/home.css';
+@import './screens/situation.css';
+@import './screens/loading.css';
+@import './screens/course.css';
+@import './screens/place.css';
+@import './screens/benefits.css';
+@import './screens/stay.css';
+@import './screens/store.css';

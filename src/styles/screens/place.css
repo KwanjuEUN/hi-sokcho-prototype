@@ -1,0 +1,156 @@
+/* 장소 상세 (S-03) */
+.gal {
+  position: relative;
+  flex: none;
+  aspect-ratio: 4/3;
+  background: #ddd;
+}
+.gal .rail {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  height: 100%;
+  scrollbar-width: none;
+}
+.gal .rail::-webkit-scrollbar {
+  display: none;
+}
+.gal .rail > div {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+}
+.gal svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.gal .cnt {
+  position: absolute;
+  right: 12px;
+  bottom: 28px;
+  background: rgba(17, 24, 39, 0.6);
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 9px;
+  border-radius: 10px;
+}
+.gal .floattop {
+  position: absolute;
+  left: 10px;
+  top: 8px;
+}
+.gal .floattop .ib {
+  background: #fff;
+  width: 40px;
+  height: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+.gal .cap {
+  position: absolute;
+  left: 12px;
+  right: 60px;
+  bottom: 28px;
+  color: #fff;
+  font-size: 11px;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+}
+.gal .cap a {
+  color: #fff;
+}
+.hcr {
+  margin: 6px 20px 0;
+  font-size: 11px;
+  color: var(--mute);
+}
+.hcr a {
+  color: inherit;
+}
+.pinfo {
+  margin-top: -18px;
+  border-radius: 20px 20px 0 0;
+  background: #fff;
+  position: relative;
+  padding: 18px 20px 8px;
+}
+.pinfo .tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.pinfo h2 {
+  font-size: 24px;
+  margin: 8px 0 2px;
+}
+.pinfo .area {
+  font-size: 13px;
+  color: var(--sub);
+}
+.facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 14px 0;
+}
+.facts div {
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 10px;
+}
+.facts small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--sub);
+}
+.facts b {
+  font-size: 15px;
+  white-space: nowrap;
+}
+.reasons {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.reasons li {
+  display: flex;
+  gap: 10px;
+  font-size: 14px;
+  align-items: flex-start;
+}
+.reasons .ic {
+  color: var(--blue);
+  margin-top: 2px;
+}
+.dealcard {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 16px 0 4px;
+  padding: 14px;
+  border-radius: 14px;
+  background: var(--bsoft);
+  border: 0;
+  width: 100%;
+  text-align: left;
+}
+.dealcard .grow {
+  flex: 1;
+}
+.dealcard b {
+  color: var(--blue2);
+}
+.dealcard small {
+  display: block;
+  color: #475569;
+  font-size: 12.5px;
+}
+.src {
+  font-size: 11.5px;
+  color: var(--mute);
+  margin: 12px 0;
+}
+.visit {
+  width: 100%;
+  margin-top: 6px;
+}
