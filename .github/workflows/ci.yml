@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: 린트 · 테스트 · 빌드
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: 린트
+        run: npm run lint
+      - name: 코드 형식
+        run: npm run format:check
+      - name: 단위 테스트
+        run: npm test
+      - name: 코스 엔진 측정 (조건 조합 4,032건 + 하루 코스 표본)
+        run: npm run evaluate -- --durations 120,180,240 --day-sample 12
+      - name: 배포 빌드
+        run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hi-sokcho-dist
+          path: dist/
+          retention-days: 14
